@@ -106,10 +106,10 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Copilot code review billing will default to the organization](https://quintelier.dev/updates/copilot-code-review-billing-will-default-to-the-organization/)
-* [azure: [In preview] Public Preview: ECMP Nexthop](https://quintelier.dev/updates/in-preview-public-preview-ecmp-nexthop/)
-* [security: Defending against ARTEX with Microsoft Perception](https://quintelier.dev/updates/defending-against-artex-with-microsoft-perception/)
-* [dotnet: Introducing DocumentExtractionClient (preview): Extract documents in .NET](https://quintelier.dev/updates/introducing-documentextractionclient-preview-extract-documents-in-net/)
+* [github: Deprecating redirect URI fragments for OAuth and GitHub Apps](https://quintelier.dev/updates/deprecating-redirect-uri-fragments-for-oauth-and-github-apps/)
+* [azure: [Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central](https://quintelier.dev/updates/launched-generally-available-azure-database-for-mysql-flexible-server-in-india-south-central/)
+* [security: Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://quintelier.dev/updates/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
+* [dotnet: Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://quintelier.dev/updates/build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry/)
 * [ai: What’s new in Microsoft Foundry | Ignite 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-foundry-ignite-2026/)
 <!-- UPDATES-LIST:END -->
 
