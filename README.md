@@ -106,9 +106,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Deprecating redirect URI fragments for OAuth and GitHub Apps](https://quintelier.dev/updates/deprecating-redirect-uri-fragments-for-oauth-and-github-apps/)
-* [azure: [Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central](https://quintelier.dev/updates/launched-generally-available-azure-database-for-mysql-flexible-server-in-india-south-central/)
-* [security: Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://quintelier.dev/updates/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
+* [github: Per-model token breakdown in the AI usage REST API](https://quintelier.dev/updates/per-model-token-breakdown-in-the-ai-usage-rest-api/)
+* [azure: [In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance](https://quintelier.dev/updates/in-preview-public-preview-shared-capacity-in-azure-virtual-network-routing-appliance/)
+* [security: Threat actors use AI-assisted framework to target Linux systems](https://quintelier.dev/updates/threat-actors-use-ai-assisted-framework-to-target-linux-systems/)
 * [dotnet: Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://quintelier.dev/updates/build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry/)
 * [ai: What’s new in Microsoft Foundry | Ignite 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-foundry-ignite-2026/)
 <!-- UPDATES-LIST:END -->
