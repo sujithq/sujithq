@@ -106,9 +106,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Per-model token breakdown in the AI usage REST API](https://quintelier.dev/updates/per-model-token-breakdown-in-the-ai-usage-rest-api/)
-* [azure: [In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance](https://quintelier.dev/updates/in-preview-public-preview-shared-capacity-in-azure-virtual-network-routing-appliance/)
-* [security: Threat actors use AI-assisted framework to target Linux systems](https://quintelier.dev/updates/threat-actors-use-ai-assisted-framework-to-target-linux-systems/)
+* [github: GitHub Copilot server-to-server authentication is now generally available](https://quintelier.dev/updates/github-copilot-server-to-server-authentication-is-now-generally-available/)
+* [azure: [Launched] Generally Available: Configure server information exposure in Azure Application Gateway](https://quintelier.dev/updates/launched-generally-available-configure-server-information-exposure-in-azure-application-gateway/)
+* [security: What’s new in Microsoft Security: December 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-security-december-2026/)
 * [dotnet: Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://quintelier.dev/updates/build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry/)
 * [ai: What’s new in Microsoft Foundry | Ignite 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-foundry-ignite-2026/)
 <!-- UPDATES-LIST:END -->
