@@ -106,7 +106,7 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: GitHub Copilot server-to-server authentication is now generally available](https://quintelier.dev/updates/github-copilot-server-to-server-authentication-is-now-generally-available/)
+* [github: Billing contact email verification is now available](https://quintelier.dev/updates/billing-contact-email-verification-is-now-available/)
 * [azure: [Launched] Generally Available: Configure server information exposure in Azure Application Gateway](https://quintelier.dev/updates/launched-generally-available-configure-server-information-exposure-in-azure-application-gateway/)
 * [security: What’s new in Microsoft Security: December 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-security-december-2026/)
 * [dotnet: Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://quintelier.dev/updates/build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry/)
