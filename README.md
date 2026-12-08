@@ -107,10 +107,10 @@ Currently working on:
 
 <!-- UPDATES-LIST:START -->
 * [github: Billing contact email verification is now available](https://quintelier.dev/updates/billing-contact-email-verification-is-now-available/)
-* [azure: [Launched] Generally Available: Configure server information exposure in Azure Application Gateway](https://quintelier.dev/updates/launched-generally-available-configure-server-information-exposure-in-azure-application-gateway/)
+* [azure: [Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions](https://quintelier.dev/updates/launched-generally-available-post-quantum-tls-key-exchange-for-azure-app-service-and-azure-functions/)
 * [security: What’s new in Microsoft Security: December 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-security-december-2026/)
-* [dotnet: Build a .NET decision agent with Microsoft Agent Framework and Foundry](https://quintelier.dev/updates/build-a-net-decision-agent-with-microsoft-agent-framework-and-foundry/)
-* [ai: What’s new in Microsoft Foundry | Ignite 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-foundry-ignite-2026/)
+* [dotnet: Add semantic search to Jellyfin with the .NET AI stack](https://quintelier.dev/updates/add-semantic-search-to-jellyfin-with-the-net-ai-stack/)
+* [ai: Hosted agents on your own AKS cluster, in public preview](https://quintelier.dev/updates/hosted-agents-on-your-own-aks-cluster-in-public-preview/)
 <!-- UPDATES-LIST:END -->
 
 #### (Auto-updated via GitHub Action)
