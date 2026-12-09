@@ -106,11 +106,11 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Billing contact email verification is now available](https://quintelier.dev/updates/billing-contact-email-verification-is-now-available/)
-* [azure: [Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions](https://quintelier.dev/updates/launched-generally-available-post-quantum-tls-key-exchange-for-azure-app-service-and-azure-functions/)
-* [security: What’s new in Microsoft Security: December 2026](https://quintelier.dev/updates/what-s-new-in-microsoft-security-december-2026/)
-* [dotnet: Add semantic search to Jellyfin with the .NET AI stack](https://quintelier.dev/updates/add-semantic-search-to-jellyfin-with-the-net-ai-stack/)
-* [ai: Hosted agents on your own AKS cluster, in public preview](https://quintelier.dev/updates/hosted-agents-on-your-own-aks-cluster-in-public-preview/)
+* [github: Dependabot self-hosted runners will require Docker 23+](https://quintelier.dev/updates/dependabot-self-hosted-runners-will-require-docker-23/)
+* [azure: [Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan](https://quintelier.dev/updates/launched-generally-available-microsoft-azure-now-available-from-new-cloud-region-in-taiwan/)
+* [security: ClickFix campaign targets crypto users with AI coding agent](https://quintelier.dev/updates/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)
+* [dotnet: .NET and .NET Framework December 2026 servicing updates](https://quintelier.dev/updates/net-and-net-framework-december-2026-servicing-updates/)
+* [ai: Foundry hosted agents: run coding harnesses like OpenCode and Pi](https://quintelier.dev/updates/foundry-hosted-agents-run-coding-harnesses-like-opencode-and-pi/)
 <!-- UPDATES-LIST:END -->
 
 #### (Auto-updated via GitHub Action)
