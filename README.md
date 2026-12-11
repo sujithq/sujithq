@@ -106,10 +106,10 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Dependabot self-hosted runners will require Docker 23+](https://quintelier.dev/updates/dependabot-self-hosted-runners-will-require-docker-23/)
-* [azure: [Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan](https://quintelier.dev/updates/launched-generally-available-microsoft-azure-now-available-from-new-cloud-region-in-taiwan/)
+* [github: Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://quintelier.dev/updates/work-with-word-excel-and-powerpoint-files-in-the-github-copilot-app/)
+* [azure: [In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://quintelier.dev/updates/in-preview-public-preview-postgresql-19-support-for-the-ai-extension-stack-on-azure-database-for-postgresql/)
 * [security: ClickFix campaign targets crypto users with AI coding agent](https://quintelier.dev/updates/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)
-* [dotnet: .NET and .NET Framework December 2026 servicing updates](https://quintelier.dev/updates/net-and-net-framework-december-2026-servicing-updates/)
+* [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
 * [ai: Foundry hosted agents: run coding harnesses like OpenCode and Pi](https://quintelier.dev/updates/foundry-hosted-agents-run-coding-harnesses-like-opencode-and-pi/)
 <!-- UPDATES-LIST:END -->
 
