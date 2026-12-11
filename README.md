@@ -106,11 +106,11 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Work with Word, Excel and PowerPoint files in the GitHub Copilot app](https://quintelier.dev/updates/work-with-word-excel-and-powerpoint-files-in-the-github-copilot-app/)
+* [github: Issue statuses and repository boards preview improvements](https://quintelier.dev/updates/issue-statuses-and-repository-boards-preview-improvements/)
 * [azure: [In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://quintelier.dev/updates/in-preview-public-preview-postgresql-19-support-for-the-ai-extension-stack-on-azure-database-for-postgresql/)
-* [security: ClickFix campaign targets crypto users with AI coding agent](https://quintelier.dev/updates/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)
+* [security: ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](https://quintelier.dev/updates/shadowwraith-frostymorph-reverse-engineering-secret-blizzard-s-net-arsenal/)
 * [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
-* [ai: Foundry hosted agents: run coding harnesses like OpenCode and Pi](https://quintelier.dev/updates/foundry-hosted-agents-run-coding-harnesses-like-opencode-and-pi/)
+* [ai: Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding](https://quintelier.dev/updates/trusted-agents-need-trusted-content-what-s-new-in-azure-document-intelligence-and-content-understanding/)
 <!-- UPDATES-LIST:END -->
 
 #### (Auto-updated via GitHub Action)
