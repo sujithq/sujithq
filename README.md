@@ -106,9 +106,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Issue statuses and repository boards preview improvements](https://quintelier.dev/updates/issue-statuses-and-repository-boards-preview-improvements/)
+* [github: GPT-6.3 Astra in GitHub Copilot](https://quintelier.dev/updates/gpt-6-3-astra-in-github-copilot/)
 * [azure: [In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://quintelier.dev/updates/in-preview-public-preview-postgresql-19-support-for-the-ai-extension-stack-on-azure-database-for-postgresql/)
-* [security: ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](https://quintelier.dev/updates/shadowwraith-frostymorph-reverse-engineering-secret-blizzard-s-net-arsenal/)
+* [security: Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://quintelier.dev/updates/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
 * [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
 * [ai: Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding](https://quintelier.dev/updates/trusted-agents-need-trusted-content-what-s-new-in-azure-document-intelligence-and-content-understanding/)
 <!-- UPDATES-LIST:END -->
