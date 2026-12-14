@@ -106,7 +106,7 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: GPT-6.3 Astra in GitHub Copilot](https://quintelier.dev/updates/gpt-6-3-astra-in-github-copilot/)
+* [github: Decision models in GitHub Copilot](https://quintelier.dev/updates/decision-models-in-github-copilot/)
 * [azure: [In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://quintelier.dev/updates/in-preview-public-preview-postgresql-19-support-for-the-ai-extension-stack-on-azure-database-for-postgresql/)
 * [security: Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://quintelier.dev/updates/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
 * [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
