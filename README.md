@@ -106,11 +106,11 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: GitHub Enterprise Cloud with data residency in India and Brazil is generally available](https://quintelier.dev/updates/github-enterprise-cloud-with-data-residency-in-india-and-brazil-is-generally-available/)
+* [github: Weekly scheduled AI scans for repositories](https://quintelier.dev/updates/weekly-scheduled-ai-scans-for-repositories/)
 * [azure: [Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal](https://quintelier.dev/updates/launched-generally-available-measure-synchronization-lag-for-azure-sql-database-geo-replicas-in-the-azure-portal/)
-* [security: Agentic offensive framework used in software supply chain attack affecting hundreds](https://quintelier.dev/updates/agentic-offensive-framework-used-in-software-supply-chain-attack-affecting-hundreds/)
-* [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
-* [ai: Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding](https://quintelier.dev/updates/trusted-agents-need-trusted-content-what-s-new-in-azure-document-intelligence-and-content-understanding/)
+* [security: Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://quintelier.dev/updates/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
+* [dotnet: Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://quintelier.dev/updates/introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net/)
+* [ai: CI/CD for prompt agents in Microsoft Foundry](https://quintelier.dev/updates/ci-cd-for-prompt-agents-in-microsoft-foundry/)
 <!-- UPDATES-LIST:END -->
 
 #### (Auto-updated via GitHub Action)
