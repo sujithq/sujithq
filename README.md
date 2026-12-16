@@ -106,9 +106,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Decision models in GitHub Copilot](https://quintelier.dev/updates/decision-models-in-github-copilot/)
-* [azure: [In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL](https://quintelier.dev/updates/in-preview-public-preview-postgresql-19-support-for-the-ai-extension-stack-on-azure-database-for-postgresql/)
-* [security: Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://quintelier.dev/updates/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
+* [github: GitHub Enterprise Cloud with data residency in India and Brazil is generally available](https://quintelier.dev/updates/github-enterprise-cloud-with-data-residency-in-india-and-brazil-is-generally-available/)
+* [azure: [Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal](https://quintelier.dev/updates/launched-generally-available-measure-synchronization-lag-for-azure-sql-database-geo-replicas-in-the-azure-portal/)
+* [security: Agentic offensive framework used in software supply chain attack affecting hundreds](https://quintelier.dev/updates/agentic-offensive-framework-used-in-software-supply-chain-attack-affecting-hundreds/)
 * [dotnet: Serve open models with vLLM, .NET, and Aspire](https://quintelier.dev/updates/serve-open-models-with-vllm-net-and-aspire/)
 * [ai: Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding](https://quintelier.dev/updates/trusted-agents-need-trusted-content-what-s-new-in-azure-document-intelligence-and-content-understanding/)
 <!-- UPDATES-LIST:END -->
