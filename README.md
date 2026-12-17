@@ -106,7 +106,7 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Weekly scheduled AI scans for repositories](https://quintelier.dev/updates/weekly-scheduled-ai-scans-for-repositories/)
+* [github: GitHub Copilot is now generally available in Xcode](https://quintelier.dev/updates/github-copilot-is-now-generally-available-in-xcode/)
 * [azure: [Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal](https://quintelier.dev/updates/launched-generally-available-measure-synchronization-lag-for-azure-sql-database-geo-replicas-in-the-azure-portal/)
 * [security: Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://quintelier.dev/updates/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
 * [dotnet: Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://quintelier.dev/updates/introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net/)
