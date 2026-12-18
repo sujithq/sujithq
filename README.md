@@ -106,9 +106,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: GitHub Copilot is now generally available in Xcode](https://quintelier.dev/updates/github-copilot-is-now-generally-available-in-xcode/)
-* [azure: [Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal](https://quintelier.dev/updates/launched-generally-available-measure-synchronization-lag-for-azure-sql-database-geo-replicas-in-the-azure-portal/)
-* [security: Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://quintelier.dev/updates/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/)
+* [github: Corrected VS Code agent counts in Copilot usage metrics](https://quintelier.dev/updates/corrected-vs-code-agent-counts-in-copilot-usage-metrics/)
+* [azure: [Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter](https://quintelier.dev/updates/launched-generally-available-service-tags-for-inbound-access-rules-in-network-security-perimeter/)
+* [security: How Project Hyenas found a missing reference in ksmbd](https://quintelier.dev/updates/how-project-hyenas-found-a-missing-reference-in-ksmbd/)
 * [dotnet: Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://quintelier.dev/updates/introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net/)
 * [ai: CI/CD for prompt agents in Microsoft Foundry](https://quintelier.dev/updates/ci-cd-for-prompt-agents-in-microsoft-foundry/)
 <!-- UPDATES-LIST:END -->
