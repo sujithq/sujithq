@@ -86,6 +86,8 @@ Currently working on:
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph/?username=sujithq&bg_color=0B0F19&color=C9D1D9&line=0078D4&point=00BCF2&hide_border=true&custom_title=Activity%20Graph&title_color=0078D4)
 
+🎬 Watch [Skyline 2026 — The City of Commits](https://quintelier.dev/gh-2026-overview/) or [view the December 18, 2026 snapshot (STL)](./sujithq-2026-github-skyline.stl).
+
 ---
 
 ## Latest Posts
