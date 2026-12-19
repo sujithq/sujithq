@@ -108,9 +108,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Corrected VS Code agent counts in Copilot usage metrics](https://quintelier.dev/updates/corrected-vs-code-agent-counts-in-copilot-usage-metrics/)
-* [azure: [Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter](https://quintelier.dev/updates/launched-generally-available-service-tags-for-inbound-access-rules-in-network-security-perimeter/)
-* [security: How Project Hyenas found a missing reference in ksmbd](https://quintelier.dev/updates/how-project-hyenas-found-a-missing-reference-in-ksmbd/)
+* [github: GitHub Copilot models deprecated on December 18, 2026](https://quintelier.dev/updates/github-copilot-models-deprecated-on-december-18-2026/)
+* [azure: [Launched] Generally Available: Azure Databricks Private network gateway](https://quintelier.dev/updates/launched-generally-available-azure-databricks-private-network-gateway/)
+* [security: Accelerating the transition to stronger cryptography](https://quintelier.dev/updates/accelerating-the-transition-to-stronger-cryptography/)
 * [dotnet: Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://quintelier.dev/updates/introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net/)
 * [ai: CI/CD for prompt agents in Microsoft Foundry](https://quintelier.dev/updates/ci-cd-for-prompt-agents-in-microsoft-foundry/)
 <!-- UPDATES-LIST:END -->
