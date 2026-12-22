@@ -108,11 +108,11 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: GitHub Copilot models deprecated on December 18, 2026](https://quintelier.dev/updates/github-copilot-models-deprecated-on-december-18-2026/)
-* [azure: [Launched] Generally Available: Azure Databricks Private network gateway](https://quintelier.dev/updates/launched-generally-available-azure-databricks-private-network-gateway/)
-* [security: Accelerating the transition to stronger cryptography](https://quintelier.dev/updates/accelerating-the-transition-to-stronger-cryptography/)
-* [dotnet: Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET](https://quintelier.dev/updates/introducing-idecisionclient-experimental-ask-ai-models-for-decisions-in-net/)
-* [ai: CI/CD for prompt agents in Microsoft Foundry](https://quintelier.dev/updates/ci-cd-for-prompt-agents-in-microsoft-foundry/)
+* [github: Email notification fixes on github.com](https://quintelier.dev/updates/email-notification-fixes-on-github-com/)
+* [azure: [Launched] Generally Available: Vector data type support in mssql-python](https://quintelier.dev/updates/launched-generally-available-vector-data-type-support-in-mssql-python/)
+* [security: Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX](https://quintelier.dev/updates/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/)
+* [dotnet: QR scanning, photo effects, and live filters in CameraView v9](https://quintelier.dev/updates/qr-scanning-photo-effects-and-live-filters-in-cameraview-v9/)
+* [ai: Disable Preview Features on the Foundry Project API](https://quintelier.dev/updates/disable-preview-features-on-the-foundry-project-api/)
 <!-- UPDATES-LIST:END -->
 
 #### (Auto-updated via GitHub Action)
