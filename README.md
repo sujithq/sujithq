@@ -108,9 +108,9 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Email notification fixes on github.com](https://quintelier.dev/updates/email-notification-fixes-on-github-com/)
+* [github: Secret scanning adds a detector for Confluent](https://quintelier.dev/updates/secret-scanning-adds-a-detector-for-confluent/)
 * [azure: [Launched] Generally Available: Vector data type support in mssql-python](https://quintelier.dev/updates/launched-generally-available-vector-data-type-support-in-mssql-python/)
-* [security: Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX](https://quintelier.dev/updates/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/)
+* [security: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://quintelier.dev/updates/storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-microsoft-graph-reconnaissance-and-mailbox-access/)
 * [dotnet: QR scanning, photo effects, and live filters in CameraView v9](https://quintelier.dev/updates/qr-scanning-photo-effects-and-live-filters-in-cameraview-v9/)
 * [ai: Disable Preview Features on the Foundry Project API](https://quintelier.dev/updates/disable-preview-features-on-the-foundry-project-api/)
 <!-- UPDATES-LIST:END -->
