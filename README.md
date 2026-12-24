@@ -108,7 +108,7 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Secret scanning adds a detector for Confluent](https://quintelier.dev/updates/secret-scanning-adds-a-detector-for-confluent/)
+* [github: Secret scanning adds CrowdStrike and GoDaddy detectors](https://quintelier.dev/updates/secret-scanning-adds-crowdstrike-and-godaddy-detectors/)
 * [azure: [Launched] Generally Available: Vector data type support in mssql-python](https://quintelier.dev/updates/launched-generally-available-vector-data-type-support-in-mssql-python/)
 * [security: Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://quintelier.dev/updates/storm-3429-uses-aofs-and-targets-ivanti-integration-credentials-for-microsoft-graph-reconnaissance-and-mailbox-access/)
 * [dotnet: QR scanning, photo effects, and live filters in CameraView v9](https://quintelier.dev/updates/qr-scanning-photo-effects-and-live-filters-in-cameraview-v9/)
