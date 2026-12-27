@@ -108,7 +108,7 @@ Currently working on:
 ### 🔃 Latest Updates
 
 <!-- UPDATES-LIST:START -->
-* [github: Automations cron trigger and more in Copilot for JetBrains](https://quintelier.dev/updates/automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
+* [github: Secret scanning adds Anthropic and Baseten detectors](https://quintelier.dev/updates/secret-scanning-adds-anthropic-and-baseten-detectors/)
 * [azure: [Launched] Generally Available: Vector data type support in mssql-python](https://quintelier.dev/updates/launched-generally-available-vector-data-type-support-in-mssql-python/)
 * [security: Behind the prompts: What agentic attackers’ own conversations reveal](https://quintelier.dev/updates/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/)
 * [dotnet: QR scanning, photo effects, and live filters in CameraView v9](https://quintelier.dev/updates/qr-scanning-photo-effects-and-live-filters-in-cameraview-v9/)
