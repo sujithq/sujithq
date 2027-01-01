@@ -110,7 +110,7 @@ Currently working on:
 <!-- UPDATES-LIST:START -->
 * [github: Secret scanning adds Anthropic and Baseten detectors](https://quintelier.dev/updates/secret-scanning-adds-anthropic-and-baseten-detectors/)
 * [azure: [In preview] Public Preview: One click upgrade to Hyperscale](https://quintelier.dev/updates/in-preview-public-preview-one-click-upgrade-to-hyperscale/)
-* [security: Behind the prompts: What agentic attackers’ own conversations reveal](https://quintelier.dev/updates/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/)
+* [security: Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://quintelier.dev/updates/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/)
 * [dotnet: QR scanning, photo effects, and live filters in CameraView v9](https://quintelier.dev/updates/qr-scanning-photo-effects-and-live-filters-in-cameraview-v9/)
 * [ai: Disable Preview Features on the Foundry Project API](https://quintelier.dev/updates/disable-preview-features-on-the-foundry-project-api/)
 <!-- UPDATES-LIST:END -->
